@@ -43,8 +43,9 @@ List of OpenGL related articles:
 
   <li> (2025). Bibliotecas de carga de OpenGL: portabilidad Switch-PC. https://riunet.upv.es/. Keyword: OpenGL moderno, bibliotecas auxiliares, Switch, PC, GLAD, GLEW, GL3W. Modern OpenGL is full of auxiliari libraries, here we explore the purpose of GLAD and also its related GLEW & GL3W on PC. 
 
-  ![Auxiliary libraries on classic and modern Switch & PC OpenGL](Switch_GLAD/bibliotecasAuxiliares_OpenGL_clasico_moderno.png)
-  ![Screenshots of OpenGL using GLAD in different platforms](Switch_GLAD/capturasDePantalla_GLAD_GLEW_GL3W.png)
+  ![Auxiliary libraries on classic and modern Switch & PC OpenGL](PC__GLEW_GLAD_GL3W/bibliotecasAuxiliares_OpenGL_clasico_moderno.png)
+      
+  ![Screenshots of OpenGL using GLAD in different platforms](PC__GLEW_GLAD_GL3W/capturasDePantalla_GLAD_GLEW_GL3W.png)
   ![Using GLAD on a project for Swith+devkitA64](Switch_GLAD/glad_enUnProyectoParaPC.png)
 
   References:
