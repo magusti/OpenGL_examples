@@ -46,7 +46,7 @@ List of OpenGL related articles:
   ![Auxiliary libraries on classic and modern Switch & PC OpenGL](PC__GLEW_GLAD_GL3W/bibliotecasAuxiliares_OpenGL_clasico_moderno.png)
       
   ![Screenshots of OpenGL using GLAD in different platforms](PC__GLEW_GLAD_GL3W/capturasDePantalla_GLAD_GLEW_GL3W.png)
-  ![Using GLAD on a project for Swith+devkitA64](Switch_GLAD/glad_enUnProyectoParaPC.png)
+  ![Using GLAD on a project for Swith+devkitA64](PC__GLEW_GLAD_GL3W/glad_enUnProyectoParaPC.png)
 
   References:
  * EGL for Switch (https://github.com/magusti/Switch-homebrew-development#egl-on-switch).
