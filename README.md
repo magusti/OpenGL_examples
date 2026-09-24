@@ -54,6 +54,15 @@ List of OpenGL related articles:
  
   ![repo](https://github.com/magusti/OpenGL_examples/tree/master/PC__GLEW_GLAD_GL3W/).
   </li>
+  
+  <li> (2027???). OpenGL CPU vs GPU. In progress... 
+  
+  ![OpenGL executing on CPU](CPU_vs_GPU/OpenGL_enCPU.png)
+  
+  ![OpenGL executing on GPU](CPU_vs_GPU/OpenGL_enGPU.png)
+
+  ![repo](https://github.com/magusti/OpenGL_examples/tree/master/CPU_vs_GPU).
+  </li>
 </ul>
 
 
